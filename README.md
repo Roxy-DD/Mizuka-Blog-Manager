@@ -72,18 +72,21 @@ Mizuka Blog Manager 是一个基于 Flask 的轻量级博客管理系统，专�
 
 ### 主界面
 <div align="center">
-  <img src="img/main_interface.png" alt="主界面预览">
+  <img src="https://siyuan-roxy.oss-cn-chengdu.aliyuncs.com/20251114070217.png" alt="主界面预览">
 </div>
+
 
 ### 文章编辑器
 <div align="center">
-  <img src="img/post_editor.png" alt="文章编辑器预览">
+  <img src="https://siyuan-roxy.oss-cn-chengdu.aliyuncs.com/20251114070316.png" alt="文章编辑器预览">
 </div>
+
 
 ### 文章管理
 <div align="center">
-  <img src="img/post_management.png" alt="文章管理预览">
+  <img src="https://siyuan-roxy.oss-cn-chengdu.aliyuncs.com/20251114070347.png" alt="文章管理预览">
 </div>
+
 
 ## 📁 项目结构
 
