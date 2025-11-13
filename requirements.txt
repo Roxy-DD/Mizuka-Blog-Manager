@@ -1,0 +1,12 @@
+# Mizuka Blog Manager - Python依赖
+# 许可证：GPLv3
+# 所有依赖均为与GPLv3兼容的开源许可证
+
+# Web框架 - BSD 3-Clause License
+Flask>=2.0.0
+
+# YAML处理 - MIT License
+PyYAML>=5.4.0
+
+# Markdown处理 - BSD 3-Clause License
+Markdown>=3.3.0
